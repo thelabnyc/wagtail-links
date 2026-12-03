@@ -27,7 +27,7 @@ dev = [
     "tox==4.67.17",
     "mypy (==2.4.1)",
     "django-stubs (==6.1.2)",
-    "coverage (==7.17.5)",
+    "coverage (==7.18.0)",
     "tox-uv>=1.37.10",
 ]
 
