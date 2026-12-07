@@ -24,11 +24,11 @@ Repository = "https://gitlab.com/thelabnyc/wagtail-links"
 [dependency-groups]
 dev = [
     "ruff>=0.17.6",
-    "tox==4.67.19",
+    "tox==4.67.20",
     "mypy (==2.4.1)",
     "django-stubs (==6.1.2)",
     "coverage (==7.18.0)",
-    "tox-uv>=1.37.10",
+    "tox-uv>=1.37.11",
 ]
 
 [tool.hatch.build.targets.wheel]
