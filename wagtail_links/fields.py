@@ -5,7 +5,7 @@ from django.core.exceptions import ImproperlyConfigured
 from django.db.models.fields import SlugField
 
 
-class NullSlugField(SlugField):  # type:ignore[type-arg]
+class NullSlugField(SlugField):
     """
     SlugField that stores '' as None and returns None as ''
 
