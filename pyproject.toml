@@ -24,7 +24,7 @@ Repository = "https://gitlab.com/thelabnyc/wagtail-links"
 [dependency-groups]
 dev = [
     "ruff>=0.17.6",
-    "tox==4.68.0",
+    "tox==4.68.1",
     "mypy (==2.4.1)",
     "django-stubs (==6.1.3)",
     "coverage (==7.18.0)",
